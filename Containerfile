@@ -2,7 +2,7 @@ FROM docker.io/mikefarah/yq:4.55.1@sha256:fa87b3ad7c976c0bed64906caf15d7038da29b
 
 # ---
 
-FROM docker.io/debian:13.8-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747 AS dyff
+FROM docker.io/debian:13.8-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 AS dyff
 
 WORKDIR /work
 
@@ -12,7 +12,7 @@ RUN tar xf dyff.tgz
 
 # ---
 
-FROM docker.io/debian:13.8-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747
+FROM docker.io/debian:13.8-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
 
 RUN apt update \
   && apt install -y --no-install-recommends \
